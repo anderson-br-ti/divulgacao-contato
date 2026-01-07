@@ -1,0 +1,159 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+body {
+    height: 100vh;
+}
+
+.header {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    margin: 20px;
+    position: sticky;
+    top: 20px;
+}
+
+.header img {
+    width: 50px;
+    height: 50px;
+}
+
+.header a {
+    color: white;
+    text-decoration: none;
+    margin-left: 10px;
+    cursor: pointer;
+}
+
+.principal-box {
+    display: flex;
+    align-items: center;
+    padding: 70px;
+    justify-content: space-around;
+}
+
+.main {
+    width: 50%;
+}
+
+.logo {
+    height: 300px;
+}
+
+p {
+    color: white;
+    font-size: 20px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+button {
+    color: white;
+    background-color: darkorange;
+    border-radius: 5px;
+    border: none;
+    width: 180px;
+    height: 50px;
+    cursor: pointer;
+    margin-top: 20px;
+    font-size: 18px;
+}
+
+.dupla {
+    height: 500px;
+}
+
+.whatsapp img {
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+    height: 50px;
+    width: 50px;
+}
+
+.video {
+    position: fixed;
+    z-index: -1;
+    top: 0;
+}
+
+video {
+    min-height: 100%;
+    min-width: 100%;
+    position: fixed;
+    top: 0;
+}
+
+.mascara {
+    height: 100%;
+    width: 100%;
+    background: linear-gradient(109deg, rgba(10, 12, 16, 0.99) 15%, rgba(10, 12, 16, 0.7) 50%, rgba(10, 12, 16, 0.99) 85%);
+    position: fixed;
+    top: 0;
+}
+
+.header a:hover {
+    color: darkorange;
+    transition: 0.5s ease-in-out;
+}
+
+
+.form-contato {
+    background-color: white;
+    display: flex;
+    gap: 12px;
+    flex-direction: column;
+    position: fixed;
+    top: 370px;
+    left: -200px;
+    padding: 15px;
+    border-radius: 10px;
+    transition: left 1s ease-in-out;
+}
+
+
+input {
+    height: 30px;
+    border-radius: 10px;
+    border: 0.5px solid #000080;
+    padding-left: 4px;
+    outline-color: darkorange;
+}
+
+
+textarea {
+    height: 80px;
+    border-radius: 10px;
+    border: 0.5px solid #000080;
+    padding-left: 4px;
+    outline-color: darkorange;
+}
+
+
+.mascara-form {
+    visibility: hidden;
+    position: fixed;
+    top: 0;
+    width: 100vw;
+    height: 100vh;
+    background: linear-gradient(109deg, rgba(10, 12, 16, 0.99) 15%, rgba(10, 12, 16, 0.7) 50%, rgba(10, 12, 16, 0.99) 85%);
+    transition: visibility 1s ease-out;
+}
+
+.fale-conosco:hover {
+    width: 190px;
+    height: 60px;
+    font-size: 20px;
+    transition: 0.5s ease-in-out;
+}
+
+.pedir-valor:hover {
+    width: 190px;
+    height: 60px;
+    font-size: 20px;
+    transition: 0.5s ease-in-out;
+}
